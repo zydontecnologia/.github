@@ -66,7 +66,6 @@ Plugins e integrações do lado do servidor.
 - [zydon-plugin-frenet-api](https://github.com/zydontecnologia/zydon-plugin-frenet-api)
 - [zydon-plugin-sankhya-api](https://github.com/zydontecnologia/zydon-plugin-sankhya-api)
 - [zydon-plugin-omie-api](https://github.com/zydontecnologia/zydon-plugin-omie-api)
-- [zydon-plugin-portal-renderer-api](https://github.com/zydontecnologia/zydon-plugin-portal-renderer-api)
 
 ## Frontend Plugins + Config
 
@@ -79,7 +78,6 @@ Plugins de frontend e configurações de ambiente.
 - [zydon-plugin-frenet](https://github.com/zydontecnologia/zydon-plugin-frenet)
 - [zydon-plugin-sankhya](https://github.com/zydontecnologia/zydon-plugin-sankhya)
 - [zydon-plugin-omie](https://github.com/zydontecnologia/zydon-plugin-omie)
-- [zydon-plugin-portal-renderer](https://github.com/zydontecnologia/zydon-plugin-portal-renderer)
 
 ## Devops
 
